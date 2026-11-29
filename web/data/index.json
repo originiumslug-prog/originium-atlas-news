@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-11-29T00:47:48.295822+00:00",
-  "lastSuccessfulCheckAt": "2026-11-29T00:47:48.295822+00:00",
-  "lastFullScanAt": "2026-11-28T02:09:50.381962+00:00",
-  "officialCount": 495,
+  "lastAttemptAt": "2026-11-29T09:23:00.819963+00:00",
+  "lastSuccessfulCheckAt": "2026-11-29T09:23:00.819963+00:00",
+  "lastFullScanAt": "2026-11-29T09:23:00.819963+00:00",
+  "officialCount": 496,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5236,
+      "title": "データ更新のお知らせ",
+      "category": "メンテナンス",
+      "publishedAt": 1795921200035,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5236",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/27/XCuAR7i2.png",
+      "excerpt": "いつも『アークナイツ』をプレイしていただき、ありがとうございます。 2026年11月30日（月）16:00 にて、データ更新を実施いたします。 ◆実施日時 2026年11月30日（月）16:00 ~ 16:10 ◆対応内容の詳細 ▼実装準備および更新内容 ・サイドストーリー「紅炎遣らう落葉」復刻ライト版の実装準備 ・「ポジションサッカー選手権」第二段階の開催",
+      "sourceSha256": "3a318179e00741c3bed6ea49e12925cc9b2286b78314707f65dec52f5aba5981",
+      "checkedAt": "2026-11-29T09:22:08.291077+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5236.json",
+      "imagePath": null
+    },
     {
       "id": 5221,
       "title": "アークナイツ × モンスターハンター 復刻開催！",
