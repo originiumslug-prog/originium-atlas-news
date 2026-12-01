@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-11-30T23:39:02.394649+00:00",
-  "lastSuccessfulCheckAt": "2026-11-30T23:39:02.394649+00:00",
-  "lastFullScanAt": "2026-11-30T10:32:34.598707+00:00",
-  "officialCount": 496,
+  "lastAttemptAt": "2026-12-01T12:11:22.258330+00:00",
+  "lastSuccessfulCheckAt": "2026-12-01T12:11:22.258330+00:00",
+  "lastFullScanAt": "2026-12-01T12:11:22.258330+00:00",
+  "officialCount": 497,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5242,
+      "title": "キャリア決済キャンペーン",
+      "category": "お知らせ",
+      "publishedAt": 1796094000260,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5242",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/01/PiPyFtfH.png",
+      "excerpt": "現在、各キャリアにて「キャリア決済キャンペーン」を実施しております。 キャンペーンの内容については、下記のリンクより各キャリアのキャンペーン詳細サイトをご確認ください。 ▼開催日時 2026年12月1日（火）0:00 ~ 2027年1月12日（火）23:59 ▼各キャリアのキャンペーン詳細サイト（※外部サイト） ・auをご利用の方は【 こちら 】 ※ キャン",
+      "sourceSha256": "43382f05a65dba5e9f00a48981c74614dd459183447a47c8b6ee7082030ee6b2",
+      "checkedAt": "2026-12-01T12:10:30.957683+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5242.json",
+      "imagePath": null
+    },
     {
       "id": 5236,
       "title": "データ更新のお知らせ",
