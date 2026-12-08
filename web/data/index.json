@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-07T16:09:19.394665+00:00",
-  "lastSuccessfulCheckAt": "2026-12-07T16:09:19.394665+00:00",
-  "lastFullScanAt": "2026-12-06T22:03:00.934242+00:00",
-  "officialCount": 497,
+  "lastAttemptAt": "2026-12-08T05:24:46.384043+00:00",
+  "lastSuccessfulCheckAt": "2026-12-08T05:24:46.384043+00:00",
+  "lastFullScanAt": "2026-12-08T05:24:46.384043+00:00",
+  "officialCount": 498,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5298,
+      "title": "危機契約#5 作戦コード「澄墨」",
+      "category": "イベント",
+      "publishedAt": 1796698800183,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5298",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/07/JKll_gv4.png",
+      "excerpt": "過去から現在に至るまで、命を賭して目標を達成した報酬としてロドスの運営を支える物資を供給してきた「危機契約」は、ロドスの重要なパートナーである。 そしてこれからも、ロドスは「危機契約」に向き合い続ける。救いを求める多くの命に応えるために。 ◆イベント概要 期間限定イベント「危機契約#5」、12月10日からスタート！ 本イベントでは、通常試験区画と緊急試験区画",
+      "sourceSha256": "e530ab35df220d923f6072d92943a87119de0a3896547d6db35c293f6a2833e7",
+      "checkedAt": "2026-12-08T05:23:53.648297+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5298.json",
+      "imagePath": null
+    },
     {
       "id": 5242,
       "title": "キャリア決済キャンペーン",
