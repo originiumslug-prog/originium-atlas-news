@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-09T02:53:30.417252+00:00",
-  "lastSuccessfulCheckAt": "2026-12-09T02:53:30.417252+00:00",
-  "lastFullScanAt": "2026-12-08T05:24:46.384043+00:00",
-  "officialCount": 498,
+  "lastAttemptAt": "2026-12-09T17:18:31.913572+00:00",
+  "lastSuccessfulCheckAt": "2026-12-09T17:18:31.913572+00:00",
+  "lastFullScanAt": "2026-12-09T17:18:31.913572+00:00",
+  "officialCount": 499,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5329,
+      "title": "データ更新のお知らせ",
+      "category": "メンテナンス",
+      "publishedAt": 1796785200422,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5329",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/-KqEIyOU.png",
+      "excerpt": "いつも『アークナイツ』をプレイしていただき、ありがとうございます。 2026年12月17日（木）10:00 より、アプリ更新およびメンテナンスを実施いたします。 ※ メンテナンス後、各ストアでのアプリ更新が必須となります。 ◆実施日時 2026年12月17日（木）10:00 ~ 16:00 ◆対応内容の詳細 ▼PC版の更新 新機能実装、不具合修正およびパフォ",
+      "sourceSha256": "7a0cc407486b3b29890837a124448926bbdf1d938dac37eed00c8c4f45349c2c",
+      "checkedAt": "2026-12-09T17:17:36.099373+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5329.json",
+      "imagePath": null
+    },
     {
       "id": 5298,
       "title": "危機契約#5 作戦コード「澄墨」",
