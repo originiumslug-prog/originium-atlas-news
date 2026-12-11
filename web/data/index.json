@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-11T00:36:49.945205+00:00",
-  "lastSuccessfulCheckAt": "2026-12-11T00:36:49.945205+00:00",
+  "lastAttemptAt": "2026-12-11T15:42:44.027853+00:00",
+  "lastSuccessfulCheckAt": "2026-12-11T15:42:44.027853+00:00",
   "lastFullScanAt": "2026-12-11T00:36:49.945205+00:00",
-  "officialCount": 499,
+  "officialCount": 500,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5331,
+      "title": "アークナイツ × マイリトルポニー コラボ",
+      "category": "イベント",
+      "publishedAt": 1796968800442,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5331",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/10/ZfSChxVb.png",
+      "excerpt": "2026年12月17日（木）より、アークナイツ × マイリトルポニー コラボキャンペーンを開催いたします！ ◆コラボキャンペーン「魔法と友情」 開催期間中にログインすると、下記の報酬が受け取れます。 ▼報酬内容 2026年12月17日（木）16:00 以降に受取可能：家具「友情の日記」、家具パーツ × 500、中級作戦記録 × 20 2026年12月18日（",
+      "sourceSha256": "67ff996ef59bda35fd397afd6b37a8c21d277ca42b4e0b33a0805540a09f859a",
+      "checkedAt": "2026-12-11T15:42:42.099235+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5331.json",
+      "imagePath": null
+    },
     {
       "id": 5329,
       "title": "データ更新のお知らせ",
