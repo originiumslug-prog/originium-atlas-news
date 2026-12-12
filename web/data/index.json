@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-11T15:42:44.027853+00:00",
-  "lastSuccessfulCheckAt": "2026-12-11T15:42:44.027853+00:00",
-  "lastFullScanAt": "2026-12-11T00:36:49.945205+00:00",
-  "officialCount": 500,
+  "lastAttemptAt": "2026-12-12T08:25:27.183938+00:00",
+  "lastSuccessfulCheckAt": "2026-12-12T08:25:27.183938+00:00",
+  "lastFullScanAt": "2026-12-12T08:25:27.183938+00:00",
+  "officialCount": 501,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5334,
+      "title": "メンテナンスおよびアプリ更新のお知らせ",
+      "category": "アップデート",
+      "publishedAt": 1797044400770,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5334",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/lzHW_e-a.png",
+      "excerpt": "いつも『アークナイツ』をプレイしていただき、ありがとうございます。 2026年12月17日（木）10:00 より、アプリ更新およびメンテナンスを実施いたします。 ※ メンテナンス後、各ストアでのアプリ更新が必須となります。 ◆実施日時 2026年12月17日（木）10:00 ~ 16:00 ◆対応内容の詳細 ▼PC版の更新 新機能実装、不具合修正およびパフォ",
+      "sourceSha256": "e4b36c9887c2bb966f498cae3a9926f3493a026f2bceac55240ba07dd7579f7b",
+      "checkedAt": "2026-12-12T08:24:26.833752+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5334.json",
+      "imagePath": null
+    },
     {
       "id": 5331,
       "title": "アークナイツ × マイリトルポニー コラボ",
