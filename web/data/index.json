@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-13T13:49:53.130378+00:00",
-  "lastSuccessfulCheckAt": "2026-12-13T13:49:53.130378+00:00",
+  "lastAttemptAt": "2026-12-14T05:17:28.901051+00:00",
+  "lastSuccessfulCheckAt": "2026-12-14T05:17:28.901051+00:00",
   "lastFullScanAt": "2026-12-13T13:49:53.130378+00:00",
-  "officialCount": 501,
+  "officialCount": 502,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5335,
+      "title": "オムニバスストーリー「密林の腫瘍」",
+      "category": "イベント",
+      "publishedAt": 1797217200019,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5335",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/11/UDp4b5gl.png",
+      "excerpt": "◆イベント概要 期間限定イベント、オムニバスストーリー「密林の腫瘍」、12月17日からスタート！ 本イベントでは、イベントステージと一部の通常ステージでイベントアイテム「猟犬の糜汁」を入手できます。 「猟犬の糜汁」を集めることで、インサイダー専用コーデ「ホリデーHDm25」をはじめ、様々な報酬を入手できます！ ▼イベント開催期間 2026年12月17日（木）",
+      "sourceSha256": "31ddb40486ea9c7452c8cac0dc47676b05c2f7ebcfc2a0cb4e9936ba8746b41a",
+      "checkedAt": "2026-12-14T05:17:26.710404+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5335.json",
+      "imagePath": null
+    },
     {
       "id": 5334,
       "title": "メンテナンスおよびアプリ更新のお知らせ",
