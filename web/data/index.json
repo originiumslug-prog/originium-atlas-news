@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-14T23:19:01.007794+00:00",
-  "lastSuccessfulCheckAt": "2026-12-14T23:19:01.007794+00:00",
+  "lastAttemptAt": "2026-12-15T17:00:45.297308+00:00",
+  "lastSuccessfulCheckAt": "2026-12-15T17:00:45.297308+00:00",
   "lastFullScanAt": "2026-12-14T23:19:01.007794+00:00",
   "officialCount": 502,
   "imageMode": "official-links",
@@ -60,9 +60,9 @@
       "offlineAt": 0,
       "url": "https://arknights.jp/news/5329",
       "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/08/-KqEIyOU.png",
-      "excerpt": "いつも『アークナイツ』をプレイしていただき、ありがとうございます。 2026年12月17日（木）10:00 より、アプリ更新およびメンテナンスを実施いたします。 ※ メンテナンス後、各ストアでのアプリ更新が必須となります。 ◆実施日時 2026年12月17日（木）10:00 ~ 16:00 ◆対応内容の詳細 ▼PC版の更新 新機能実装、不具合修正およびパフォ",
-      "sourceSha256": "7a0cc407486b3b29890837a124448926bbdf1d938dac37eed00c8c4f45349c2c",
-      "checkedAt": "2026-12-09T17:17:36.099373+00:00",
+      "excerpt": "いつも『アークナイツ』をプレイしていただき、ありがとうございます。 2026年12月10日（木）16:00 にて、データ更新を実施いたします。 ◆実施日時 2026年12月10日（木）16:00 ~ 16:10 ◆対応内容の詳細 ▼実装準備および更新内容 ・危機契約#5 作戦コード「澄墨」の実装準備 ・イベントスカウト「連合作戦」の開催準備 ・コーデ、期間限",
+      "sourceSha256": "113443af63047288f5520e89f956ff11324288f865446ffe329362f9bd0c442c",
+      "checkedAt": "2026-12-15T17:00:43.497773+00:00",
       "imagesMirrored": false,
       "path": "articles/5329.json",
       "imagePath": null
