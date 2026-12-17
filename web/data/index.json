@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-17T01:00:48.490105+00:00",
-  "lastSuccessfulCheckAt": "2026-12-17T01:00:48.490105+00:00",
+  "lastAttemptAt": "2026-12-17T07:43:29.762601+00:00",
+  "lastSuccessfulCheckAt": "2026-12-17T07:43:29.762601+00:00",
   "lastFullScanAt": "2026-12-16T08:09:57.307394+00:00",
   "officialCount": 502,
   "imageMode": "official-links",
