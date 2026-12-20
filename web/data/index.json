@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-19T23:59:33.905893+00:00",
-  "lastSuccessfulCheckAt": "2026-12-19T23:59:33.905893+00:00",
+  "lastAttemptAt": "2026-12-20T05:35:16.469179+00:00",
+  "lastSuccessfulCheckAt": "2026-12-20T05:35:16.469179+00:00",
   "lastFullScanAt": "2026-12-19T21:39:32.058644+00:00",
-  "officialCount": 502,
+  "officialCount": 503,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5365,
+      "title": "常設統合戦略「堕落者の黒流樹海」",
+      "category": "イベント",
+      "publishedAt": 1797735600251,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5365",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/18/tIKieGfg.png",
+      "excerpt": "黒流の奥に潜む秘密と、ボリバルを蝕む病。 すべてを確かめるべく、不可思議な樹海へと踏み出そう。 本イベントは、冒険する度に変わりゆくステージで、数々の予想外の出来事を超え、エンディングへ辿り着くことが目標です。 探索結果のスコアに応じて獲得できる「源流サンプル」集めることで、新規オペレーター「★6 メカニスト」を含む様々な報酬を入手できます。 常設統合戦略で",
+      "sourceSha256": "8c755920f9fedbcc0529f0e778d95830908c817b352ce4bbe9596990b2422e70",
+      "checkedAt": "2026-12-20T05:35:14.714373+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5365.json",
+      "imagePath": null
+    },
     {
       "id": 5335,
       "title": "オムニバスストーリー「密林の腫瘍」",
