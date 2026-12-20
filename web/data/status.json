@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-20T05:35:13.002565+00:00",
+  "startedAt": "2026-12-20T11:05:29.851473+00:00",
   "mode": "recent",
   "pages": 2,
   "officialCount": 503,
@@ -45,13 +45,11 @@
     3895,
     3894
   ],
-  "updated": [
-    5365
-  ],
+  "updated": [],
   "errors": [],
   "imageMode": "official-links",
   "downloadedBytes": 0,
   "completeBackfill": false,
-  "finishedAt": "2026-12-20T05:35:16.469179+00:00",
+  "finishedAt": "2026-12-20T11:05:33.852841+00:00",
   "status": "ok"
 }
