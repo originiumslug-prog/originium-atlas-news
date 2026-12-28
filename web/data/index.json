@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-27T23:12:45.658354+00:00",
-  "lastSuccessfulCheckAt": "2026-12-27T23:12:45.658354+00:00",
+  "lastAttemptAt": "2026-12-28T03:14:10.823620+00:00",
+  "lastSuccessfulCheckAt": "2026-12-28T03:14:10.823620+00:00",
   "lastFullScanAt": "2026-12-27T19:06:41.924918+00:00",
-  "officialCount": 507,
+  "officialCount": 508,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5542,
+      "title": "年末年始のサポート対応とストア決済について",
+      "category": "お知らせ",
+      "publishedAt": 1798426800503,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5542",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/25/asm8BcBD.png",
+      "excerpt": "いつも『アークナイツ』をプレイしていただき、誠にありがとうございます。 2026年12月29日（火）から2027年1月3日（日）の間、 年末年始のカスタマーサポートおよびストア決済についてお知らせいたします。 ◆年末年始のサポート対応について 2026年12月29日（火）から2027年1月3日（日）の間に、 お問い合わせフォームへお送りいただいたお問い合わせ",
+      "sourceSha256": "cb8c13df922b9c55ac87df6f33e8cbeb82558e9276ef991e1d1cd5ecb5c5eee8",
+      "checkedAt": "2026-12-28T03:14:08.939075+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5542.json",
+      "imagePath": null
+    },
     {
       "id": 5434,
       "title": "サイドストーリー「緋染めのビロード」復刻ライト版",
