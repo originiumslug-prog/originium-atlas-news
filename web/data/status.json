@@ -1,9 +1,10 @@
 {
-  "startedAt": "2026-12-28T03:14:07.501545+00:00",
+  "startedAt": "2026-12-28T12:20:55.996808+00:00",
   "mode": "recent",
   "pages": 2,
-  "officialCount": 508,
+  "officialCount": 509,
   "seenIds": [
+    5543,
     5542,
     5434,
     5444,
@@ -42,16 +43,15 @@
     4165,
     4153,
     4152,
-    4093,
-    4092
+    4093
   ],
   "updated": [
-    5542
+    5543
   ],
   "errors": [],
   "imageMode": "official-links",
   "downloadedBytes": 0,
   "completeBackfill": false,
-  "finishedAt": "2026-12-28T03:14:10.823620+00:00",
+  "finishedAt": "2026-12-28T12:20:59.456711+00:00",
   "status": "ok"
 }

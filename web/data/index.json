@@ -1,12 +1,27 @@
 {
   "schemaVersion": 1,
   "source": "https://arknights.jp/api/resource/news/list",
-  "lastAttemptAt": "2026-12-28T03:14:10.823620+00:00",
-  "lastSuccessfulCheckAt": "2026-12-28T03:14:10.823620+00:00",
+  "lastAttemptAt": "2026-12-28T12:20:59.456711+00:00",
+  "lastSuccessfulCheckAt": "2026-12-28T12:20:59.456711+00:00",
   "lastFullScanAt": "2026-12-27T19:06:41.924918+00:00",
-  "officialCount": 508,
+  "officialCount": 509,
   "imageMode": "official-links",
   "articles": [
+    {
+      "id": 5543,
+      "title": "アークナイツ 7th Anniversary Special Streaming「Prism」",
+      "category": "お知らせ",
+      "publishedAt": 1798448400625,
+      "offlineAt": 0,
+      "url": "https://arknights.jp/news/5543",
+      "image": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/25/ysyK-7pe.png",
+      "excerpt": "アークナイツの7周年を記念して実施する生放送、 アークナイツ 7th Anniversary Special Streaming「Prism」 10時間以上の大ボリュームで、アークナイツの生放送をお届けします。 抽選でプレゼントが当たる、配信連動Xキャンペーンも実施予定となっておりますので、ぜひご参加ください。 アークナイツの7周年を一緒にお祝いしましょう！",
+      "sourceSha256": "cc9f3844f573ef9aa9fe5f41f674a4775c68c65cd35ae626e86d087994fbb7ae",
+      "checkedAt": "2026-12-28T12:20:57.394731+00:00",
+      "imagesMirrored": false,
+      "path": "articles/5543.json",
+      "imagePath": null
+    },
     {
       "id": 5542,
       "title": "年末年始のサポート対応とストア決済について",
